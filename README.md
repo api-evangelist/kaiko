@@ -122,6 +122,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Kaiko Indices Api Overlay](https://apis.io/overlays/kaiko/kaiko-indices-api-overlay/)
 - [Kaiko Supply Api Overlay](https://apis.io/overlays/kaiko/kaiko-supply-api-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kaiko API Rules](https://apis.io/rules/kaiko/kaiko-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -167,18 +173,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 49.0 |
-| Contract governance | 18.2 |
-| Operational transparency | 31.6 |
+| Contract quality | 55.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 67.3 |
-| Access clarity | 52.6 |
+| Access clarity | 55.3 |
 
-**Agent readiness 26.9** — agent-aware
+**Agent readiness 26.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -203,8 +209,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 33.3** — Securities & Market Data
+**Regulatory alignment 27.8** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kaiko/](https://apis.io/providers/kaiko/).
 
